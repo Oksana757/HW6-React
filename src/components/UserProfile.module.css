@@ -1,0 +1,117 @@
+.profileContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  background: linear-gradient(135deg, hwb(115 6% 3%) 0%, hsl(60, 95%, 48%) 100%);
+}
+
+.profileCard {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+  transition: transform 0.3s ease; /* Плавный переход при наведении */
+}
+
+.profileCard:hover {
+  transform: translateY(-5px); /* Легкое поднятие при наведении */
+}
+
+.avatar {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 5px solid #f0f0f0;
+  margin-bottom: 20px;
+  object-fit: cover; /* Чтобы изображение не искажалось */
+}
+
+.name {
+  color: #333;
+  font-size: 28px;
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+.infoSection { 
+  margin: 30px 0;
+}
+
+.infoItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.infoItem:last-child {
+  border-bottom: none;
+}
+
+.infoLabel {
+  color: #666;
+  font-weight: 500;
+  text-align: left;
+}
+
+.infoValue {
+  color: #333;
+  font-weight: 600;
+  text-align: right;
+}
+
+.refreshButton {
+  background: linear-gradient(135deg, hwb(63 2% 1% / 0.747) 0%, #1fd70a 100%);
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.refreshButton:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px #2fef09f4;
+}
+
+.refreshButton:active {
+  transform: scale(0.98); /* Эффект нажатия */
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-size: 24px;
+  color: hsl(106, 76%, 66%);
+  font-weight: 600;
+}
+
+/* Адаптивность */
+@media (max-width: 480px) { /* Для мобильных устройств */
+  .profileCard {
+    padding: 20px;
+    margin: 10px;
+  }
+  
+  .avatar {
+    width: 120px;
+    height: 120px;
+  }
+  
+  .name {
+    font-size: 24px;
+  }
+}
